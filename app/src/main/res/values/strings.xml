@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Figure</string>
+    <string name="side1">Введите сторону 1</string>
+    <string name="side2">Введите сторону 2</string>
+    <string name="side3">Введите сторону 3</string>
+    <string name="save">Ввести</string>
+    <string name="infotxt">Ваш периметр:</string>
+    <string name="p">периметр</string>
+    <string name="figure">фигура</string>
+
+    <string-array name="spinner_items">
+        <item>Круг</item>
+        <item>Прямоугольник</item>
+        <item>Треугольник</item>
+    </string-array>
+</resources>
